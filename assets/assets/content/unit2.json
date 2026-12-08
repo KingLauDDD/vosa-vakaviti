@@ -1,0 +1,2118 @@
+{
+ "unit": 2,
+ "title": "Everyday conversation",
+ "topics": {
+  "questions": "Asking questions",
+  "numbers": "Numbers",
+  "time": "Time and days of the week",
+  "pronouns": "We, you, they",
+  "possession": "My food, my drink",
+  "verbs": "Everyday verbs",
+  "food": "Food and drink",
+  "describing": "Describing things"
+ },
+ "language": "Standard Fijian (Bauan)",
+ "mainSource": "GATTY",
+ "sources": {
+  "GATTY": {
+   "name": "Ronald Gatty, Fijian-English Dictionary (2009), Cornell University SEAP",
+   "url": "https://ecommons.cornell.edu/entities/publication/954bb366-f57b-4167-a131-6c76a80d0a1f",
+   "role": "main"
+  },
+  "MPP": {
+   "name": "NZ Ministry for Pacific Peoples — Fijian language cards (2022 and 2024 editions)",
+   "url": "https://mpia.govt.nz/assets/Resources/Pacific-Language-Cards-2022/Fijian-Language-Card.pdf"
+  },
+  "TEPAPA": {
+   "name": "Te Papa (Museum of New Zealand) — Fijian language activity book (CC BY-NC 4.0)",
+   "url": "https://www.tepapa.govt.nz/assets/76067/1693189257-fijian_language_activity_book_a4_0.pdf"
+  },
+  "WIKT": {
+   "name": "Wiktionary — Fijian entries (CC BY-SA 4.0)",
+   "url": "https://en.wiktionary.org/wiki/Category:Fijian_language"
+  },
+  "BIBLE1864": {
+   "name": "Ai Vola Tabu, 1864 (public domain, older Fijian) via bible.com",
+   "url": "https://www.bible.com/versions/3839-fij1864-ai-vola-tabu"
+  }
+ },
+ "entries": [
+  {
+   "id": "cava",
+   "fj": "cava",
+   "topic": "questions",
+   "phrase": false,
+   "sayItLike": "THAH-vah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "what? which?",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Na cava oqo?",
+       "en": "What's this?",
+       "src": "GATTY"
+      },
+      {
+       "fj": "A cava o kaya tiko?",
+       "en": "What are you saying?",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "why? (baleta na cava? — because of what?)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "whatever (cava ga)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Gatty: answering 'Na cava?' (What?) to someone is modern and brusque — it is much more polite to say 'O?'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "o-cei",
+   "fj": "O cei?",
+   "topic": "questions",
+   "phrase": true,
+   "sayItLike": "OH THEH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "who?",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "O cei a cakava?",
+       "en": "Who did it?",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "e-vei",
+   "fj": "e vei?",
+   "topic": "questions",
+   "phrase": true,
+   "sayItLike": "EH VEH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "where?",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E vei? I ra, ena ruku ni teveli.",
+       "en": "Where? Down below, under the table.",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "MPP: 'O cakacaka tiko e vei?' — Where do you work?",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vica",
+   "fj": "vica",
+   "topic": "questions",
+   "phrase": false,
+   "sayItLike": "VEE-thah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "how many? how much? (E vica…?)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E vica na kena isau?",
+       "en": "What is the price?",
+       "src": "GATTY"
+      },
+      {
+       "fj": "E vica na tamata?",
+       "en": "How many people?",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "a few, several",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E vica ga.",
+       "en": "Only a few.",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "e-naica",
+   "fj": "e naica?",
+   "topic": "questions",
+   "phrase": true,
+   "sayItLike": "EH nah-EE-thah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "when?",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "ni naica? — when? (something that hasn't happened yet)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "O na lako ni naica?",
+       "en": "When will you go?",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "o-lesu-maivei",
+   "fj": "O lesu maivei?",
+   "topic": "questions",
+   "phrase": true,
+   "sayItLike": "OH LEH-soo mah-ee-VEH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "Where have you been?",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "o-taura-na-noqu-vosa",
+   "fj": "O taura na noqu vosa?",
+   "topic": "questions",
+   "phrase": true,
+   "sayItLike": "OH tah-OO-rah NAH NOH-nggoo VOH-sah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "Do you understand what I'm saying?",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "o-sa-yabaki-vica",
+   "fj": "O sa yabaki vica?",
+   "topic": "questions",
+   "phrase": true,
+   "sayItLike": "OH SAH yah-MBAH-kee VEE-thah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "How old are you? (to a child)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Gatty notes this is asked of a child. Traditionally Fijians knew their age as older or younger than others, not in years.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "dua",
+   "fj": "dua",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "NDOO-ah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "one",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "e dua na tamata",
+       "en": "one person (a person)",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "a, an",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E dua na nomu isele?",
+       "en": "Do you have a knife?",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "someone",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Sa lako mai e dua.",
+       "en": "Someone came.",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Numbers are usually said with 'e' in front: e dua, e rua, e tolu…",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "rua",
+   "fj": "rua",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "ROO-ah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "two",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "ruasagavulu = twenty; na ikarua = the second.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tolu",
+   "fj": "tolu",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "TOH-loo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "three",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "vakatolu = three times; tolusagavulu = thirty.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "va",
+   "fj": "va",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "VAH",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "four",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "vasagavulu = forty.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lima",
+   "fj": "lima",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "LEE-mah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "five",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "tini ka lima = fifteen; limasagavulu = fifty.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ono",
+   "fj": "ono",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "OH-noh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "six",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vitu",
+   "fj": "vitu",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "VEE-too",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "seven",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "walu",
+   "fj": "walu",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "WAH-loo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "eight",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "kingfish (Spanish mackerel) — a prized eating fish",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ciwa",
+   "fj": "ciwa",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "THEE-wah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "nine",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tini",
+   "fj": "tini",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "TEE-nee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "ten",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Teens are 'ten plus': tini ka dua = eleven, tini ka rua = twelve. Tens use -sagavulu: ruasagavulu = twenty.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "drau",
+   "fj": "drau",
+   "topic": "numbers",
+   "phrase": false,
+   "sayItLike": "NDRAH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "hundred",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "e dua na drau",
+       "en": "one hundred",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "leaf (drau-na)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "nikua",
+   "fj": "nikua",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "nee-KOO-ah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "today; these days",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Same meaning as edaidai (Unit 1).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ena-noa",
+   "fj": "ena noa",
+   "topic": "time",
+   "phrase": true,
+   "sayItLike": "EH-nah NOH-ah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "yesterday",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "macawa",
+   "fj": "macawa",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "mah-THAH-wah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "week",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "sky, air, space",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Gatty: the week is an introduced idea — traditionally Fijians didn't divide the lunar month into weeks.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vula",
+   "fj": "vula",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "VOO-lah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "moon; month",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "ena vula oqo",
+       "en": "this month",
+       "src": "GATTY"
+      },
+      {
+       "fj": "ena vula sa oti",
+       "en": "last month",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Fijians traditionally followed a lunar calendar.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "yabaki",
+   "fj": "yabaki",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "yah-MBAH-kee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "year",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "(originally) the annual yam harvest",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "gauna",
+   "fj": "gauna",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "ngah-OO-nah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "time",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "ena gauna kece ga",
+       "en": "at all times",
+       "src": "GATTY"
+      },
+      {
+       "fj": "ena so na gauna",
+       "en": "sometimes",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "moniti",
+   "fj": "Moniti",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "moh-NEE-tee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "Monday",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tusiti",
+   "fj": "Tusiti",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "too-SEE-tee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "Tuesday",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vukelulu",
+   "fj": "Vukelulu",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "voo-keh-LOO-loo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "Wednesday",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lotulevu",
+   "fj": "Lotulevu",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "loh-too-LEH-voo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "Thursday",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vakaraubuka",
+   "fj": "Vakaraubuka",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "vah-kah-rah-oo-MBOO-kah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "Friday",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "From early church days: the day for gathering firewood (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vakarauwai",
+   "fj": "Vakarauwai",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "vah-kah-rah-oo-WAH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "Saturday",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "From early church days: the day for fetching water before the Sunday sabbath (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "siga-tabu",
+   "fj": "Siga Tabu",
+   "topic": "time",
+   "phrase": true,
+   "sayItLike": "SEE-ngah TAH-mboo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "Sunday, the Sabbath",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "daru-kedaru",
+   "fj": "daru / kedaru",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "NDAH-roo keh-NDAH-roo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "we two — you and me (including the listener)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Daru lako!",
+       "en": "Let's go! (the two of us)",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Fijian has separate 'we' words for two, a few, and many people — and each comes in two kinds: including the person you're talking to, or not.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "keirau",
+   "fj": "keirau",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "keh-ee-RAH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "we two — but not you (excluding the listener)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Keirau sa veikilai.",
+       "en": "We (two) have met / know each other.",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "datou-kedatou",
+   "fj": "datou / kedatou",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "ndah-TOH-oo keh-ndah-TOH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "we few — including you (three or a few more)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Tou lako!",
+       "en": "Let's go! (we three or more)",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Often shortened to 'tou'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "keitou",
+   "fj": "keitou",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "keh-ee-TOH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "we few — but not you",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Speaking to an outsider, a Fijian may use 'keitou' for themselves and their own family group (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "da-keda",
+   "fj": "da / keda",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "NDAH KEH-ndah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "we many — including you",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Me da cakava",
+       "en": "Let us (many) do it",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "keimami",
+   "fj": "keimami",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "keh-ee-MAH-mee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "we many — but not you; our",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "MPP prayer: 'Tamai Keimami mai lomalagi' — Our heavenly Father.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kemudrau",
+   "fj": "kemudrau",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "keh-moo-NDRAH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "you two",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "a very polite way to address one person",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kemudou",
+   "fj": "kemudou",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "keh-moo-NDOH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "you few (several)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "'Oh, you!' — mock telling-off",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "rau-erau",
+   "fj": "rau / erau",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "RAH-oo eh-RAH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "they two, them two",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "eratou-iratou",
+   "fj": "eratou / iratou",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "eh-rah-TOH-oo ee-rah-TOH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "they few, them few",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "era-ira",
+   "fj": "era / ira",
+   "topic": "pronouns",
+   "phrase": false,
+   "sayItLike": "EH-rah EE-rah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "they many, them",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "o ira kece",
+       "en": "all of them",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "era: he/she — said respectfully of a high chief",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kequ",
+   "fj": "kequ",
+   "topic": "possession",
+   "phrase": false,
+   "sayItLike": "KEH-nggoo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "my (food — something I'll eat)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "my (something personal to me, e.g. my appearance, my story)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "na kequ italanoa",
+       "en": "my (personal) story",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Fijian has different words for 'my': kequ for what you eat, mequ for what you drink, noqu for general things, and an ending for family and body parts (tamaqu). Gatty: in humour, a person might call their lover 'Kequ'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kemu",
+   "fj": "kemu",
+   "topic": "possession",
+   "phrase": false,
+   "sayItLike": "KEH-moo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "your (food, one person)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Oqo na kemu ika",
+       "en": "Here is your fish (for you to eat)",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "'Kemu!' — serves you right!",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kena",
+   "fj": "kena",
+   "topic": "possession",
+   "phrase": false,
+   "sayItLike": "KEH-nah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "his/her/its (food)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "its; his/her (an integral part of something)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "na kena irairai",
+       "en": "his/her/its appearance",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "mequ",
+   "fj": "mequ",
+   "topic": "possession",
+   "phrase": false,
+   "sayItLike": "MEH-nggoo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "my (drink — also fruit like oranges or mangoes, medicine pills, ice cream)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "memu",
+   "fj": "memu",
+   "topic": "possession",
+   "phrase": false,
+   "sayItLike": "MEH-moo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "your (drink, one person)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "na memu ti",
+       "en": "your tea",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "mena",
+   "fj": "mena",
+   "topic": "possession",
+   "phrase": false,
+   "sayItLike": "MEH-nah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "his/her/its (drink)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vosa",
+   "fj": "vosa",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "VOH-sah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to speak",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "vosa vei koya",
+       "en": "speak to him/her",
+       "src": "GATTY"
+      },
+      {
+       "fj": "vosa taladrodro",
+       "en": "speak fluently",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "word(s), talk, language",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "na vosa vakaViti",
+       "en": "the Fijian language",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "cakacaka",
+   "fj": "cakacaka",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "thah-kah-THAH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "work (noun); to work",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "tamata cakacaka",
+       "en": "worker",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "MPP: 'Au cakacaka tiko e…' — I work at…",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vuli-vulica",
+   "fj": "vuli / vulica",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "VOO-lee voo-LEE-thah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to study, to learn",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "na vulici ni vosa vakaViti",
+       "en": "learning the Fijian language",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "koronivuli = school; gonevuli = school child; qase ni vuli = teacher (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kila",
+   "fj": "kila",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "KEE-lah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to know, to recognise",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Drau sa veikilai tiko?",
+       "en": "Do you two know each other?",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "rai-raica",
+   "fj": "rai / raica",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "RAH-ee rah-EE-thah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "to see, look at",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "rai mai!",
+       "en": "look here!",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "opinion, view (noun)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "e na noqu rai",
+       "en": "in my view",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "rogo-rogoca",
+   "fj": "rogo / rogoca",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "ROH-ngoh roh-NGOH-thah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to hear, listen",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "to listen and obey (a chief, an employer)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "'Rogoca!' — Listen here!",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "soli-solia",
+   "fj": "soli / solia",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "SOH-lee soh-LEE-ah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "to give",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Solia mai!",
+       "en": "Give it here!",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "a gift; a contribution (noun)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vinakata",
+   "fj": "vinakata",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "vee-nah-KAH-tah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to want, wish for",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "taura",
+   "fj": "taura",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "tah-OO-rah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "to take, hold, accept",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Taura!",
+       "en": "Take it!",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "to understand",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lesu",
+   "fj": "lesu",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "LEH-soo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to return, go back",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Solia lesu",
+       "en": "Give it back",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "to have been somewhere",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tiko",
+   "fj": "tiko",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "TEE-koh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to stay, live, be (somewhere)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E tiko mai Suva.",
+       "en": "He/she is in Suva.",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "after a verb: an action still going on (-ing)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Sa moce tiko.",
+       "en": "He/she is sleeping.",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "there is / there are",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E tiko eso na suka?",
+       "en": "Is there any sugar?",
+       "src": "GATTY"
+      },
+      {
+       "fj": "Io, e tiko.",
+       "en": "Yes, there is some.",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "dabe",
+   "fj": "dabe",
+   "topic": "verbs",
+   "phrase": false,
+   "sayItLike": "NDAH-mbeh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to sit",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "dabe vakadodonu",
+       "en": "sit up straight",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "'Dabe e cake!' (Sit up — on a chair) is said to a respected visitor sitting on the floor. Men traditionally sit cross-legged; women sit with both legs to one side (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "yaqona",
+   "fj": "yaqona",
+   "topic": "food",
+   "phrase": false,
+   "sayItLike": "yah-NGGOH-nah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "kava — the ceremonial and social drink, and the plant it comes from",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "In high ceremony it may be called 'na wai ni vanua' (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ti",
+   "fj": "ti",
+   "topic": "food",
+   "phrase": false,
+   "sayItLike": "TEE",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "tea",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "dalo",
+   "fj": "dalo",
+   "topic": "food",
+   "phrase": false,
+   "sayItLike": "NDAH-loh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "taro",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "With yams, the most prestigious root crop for feasts; the cooked young leaves are 'rourou' (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "uvi",
+   "fj": "uvi",
+   "topic": "food",
+   "phrase": false,
+   "sayItLike": "OO-vee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "yam",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "A noble food for ceremonial presentations; its harvest once marked the year (yabaki) (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tavioka",
+   "fj": "tavioka",
+   "topic": "food",
+   "phrase": false,
+   "sayItLike": "tah-vee-OH-kah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "cassava",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Now the most-eaten root crop, but not prestigious for ceremonies (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ika",
+   "fj": "ika",
+   "topic": "food",
+   "phrase": false,
+   "sayItLike": "EE-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "fish",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "ika vakalolo = fish cooked in coconut cream (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "madrai",
+   "fj": "madrai",
+   "topic": "food",
+   "phrase": false,
+   "sayItLike": "mah-NDRAH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "bread",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "traditional fermented starch-food (madrai ni Viti)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Idiom 'susu madrai' (raised on bread) describes someone raised in town without village knowledge (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lovo",
+   "fj": "lovo",
+   "topic": "food",
+   "phrase": false,
+   "sayItLike": "LOH-voh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "earth oven (a feast cooked in the ground)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Prepared by men, now usually on Sundays (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "levu",
+   "fj": "levu",
+   "topic": "describing",
+   "phrase": false,
+   "sayItLike": "LEH-voo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "big, large",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "much, a lot",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E levu na nona ilavo",
+       "en": "He has a lot of money",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "many",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lailai",
+   "fj": "lailai",
+   "topic": "describing",
+   "phrase": false,
+   "sayItLike": "lah-ee-LAH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "small, little; few",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "totoka",
+   "fj": "totoka",
+   "topic": "describing",
+   "phrase": false,
+   "sayItLike": "toh-TOH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "beautiful",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "katakata",
+   "fj": "katakata",
+   "topic": "describing",
+   "phrase": false,
+   "sayItLike": "kah-tah-KAH-tah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "hot (weather, things, people); spicy",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "yalo katakata = quick-tempered (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "liliwa",
+   "fj": "liliwa",
+   "topic": "describing",
+   "phrase": false,
+   "sayItLike": "lee-LEE-wah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "cold",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Syn. batabata (Gatty).",
+   "status": "verified",
+   "audio": null
+  }
+ ]
+}

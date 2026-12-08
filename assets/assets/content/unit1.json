@@ -1,0 +1,1881 @@
+{
+ "unit": 1,
+ "title": "Greetings, family and home",
+ "topics": {
+  "greetings": "Greetings and politeness",
+  "home": "Food, home, coming and going",
+  "family": "People and family",
+  "time": "Time",
+  "core": "Core words"
+ },
+ "language": "Standard Fijian (Bauan)",
+ "mainSource": "GATTY",
+ "sources": {
+  "GATTY": {
+   "name": "Ronald Gatty, Fijian-English Dictionary (2009), Cornell University SEAP",
+   "url": "https://ecommons.cornell.edu/entities/publication/954bb366-f57b-4167-a131-6c76a80d0a1f",
+   "role": "main"
+  },
+  "MPP": {
+   "name": "NZ Ministry for Pacific Peoples — Fijian language cards (2022 and 2024 editions)",
+   "url": "https://mpia.govt.nz/assets/Resources/Pacific-Language-Cards-2022/Fijian-Language-Card.pdf"
+  },
+  "TEPAPA": {
+   "name": "Te Papa (Museum of New Zealand) — Fijian language activity book (CC BY-NC 4.0)",
+   "url": "https://www.tepapa.govt.nz/assets/76067/1693189257-fijian_language_activity_book_a4_0.pdf"
+  },
+  "WIKT": {
+   "name": "Wiktionary — Fijian entries (CC BY-SA 4.0)",
+   "url": "https://en.wiktionary.org/wiki/Category:Fijian_language"
+  },
+  "BIBLE1864": {
+   "name": "Ai Vola Tabu, 1864 (public domain, older Fijian) via bible.com",
+   "url": "https://www.bible.com/versions/3839-fij1864-ai-vola-tabu"
+  }
+ },
+ "entries": [
+  {
+   "id": "bula",
+   "fj": "Bula!",
+   "topic": "greetings",
+   "phrase": false,
+   "sayItLike": "MBOO-lah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "hello! / hi! (everyday greeting)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "cheers! (toast when drinking)",
+     "sources": [
+      "WIKT"
+     ],
+     "status": "one-source",
+     "examples": []
+    },
+    {
+     "en": "to live, to be alive",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Au bula tiko e Nasese.",
+       "en": "I live in Nasese.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "life",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "The same word covers 'hello', 'life' and 'to live' — the greeting literally wishes someone life/health. 'Bula!' is often answered 'Bula vinaka!' (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ni-sa-bula-vinaka",
+   "fj": "Ni sa bula vinaka",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "NEE SAH MBOO-lah vee-NAH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "hello / greetings (fuller form)",
+     "sources": [
+      "MPP"
+     ],
+     "status": "one-source",
+     "examples": []
+    }
+   ],
+   "notes": "Wiktionary lists 'bula vinaka' as a synonym of 'bula'. When this form is used (formal? to a group?) still needs a second source.",
+   "status": "one-source",
+   "audio": null
+  },
+  {
+   "id": "vinaka",
+   "fj": "Vinaka",
+   "topic": "greetings",
+   "phrase": false,
+   "sayItLike": "vee-NAH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "thank you",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "good",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E vinaka na kakana.",
+       "en": "The food is good.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "Context decides: on its own after a favour it means 'thank you'; describing something it means 'good'. Using 'vinaka' for a plain 'thank you' is a modern, European-influenced habit. Traditionally, thanks for a gift or a big favour is shown with a few soft claps of cupped hands, often seated or with a bowed back (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vinaka-vakalevu",
+   "fj": "Vinaka vakalevu",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "vee-NAH-kah vah-kah-LEH-voo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "thank you very much",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kerekere",
+   "fj": "Kerekere",
+   "topic": "greetings",
+   "phrase": false,
+   "sayItLike": "keh-reh-KEH-reh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "please (when asking for something)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "TEPAPA"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "a request; the custom of asking relatives for things",
+     "sources": [
+      "GATTY",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "…a sa muri na nomudou kerekere vua.",
+       "en": "…before you ask him (lit. before your requests to him). — Matthew 6:8",
+       "src": "BIBLE1864"
+      }
+     ]
+    }
+   ],
+   "notes": "Kerekere is also a social custom: relatives may ask for things and are expected to share, as part of an ongoing give-and-take (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "io",
+   "fj": "Io",
+   "topic": "greetings",
+   "phrase": false,
+   "sayItLike": "EE-oh",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "yes",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Traditionally Fijians answer with strict logic: to 'Aren't you going to town?', 'Io' means 'Yes, I'm not going.' Many people say yes by raising their eyebrows or chin, and may decline by staying silent rather than saying 'no' (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "sega",
+   "fj": "Sega",
+   "topic": "greetings",
+   "phrase": false,
+   "sayItLike": "SEH-ngah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "no!",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "— O vinakata na ti? — Sega, vinaka.",
+       "en": "— Do you want tea? — No, thank you.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "not (makes a sentence negative)",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Au sega ni kila.",
+       "en": "I don't know.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "never (sega vakadua)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "well… (thinking out loud)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "moce",
+   "fj": "Moce",
+   "topic": "greetings",
+   "phrase": false,
+   "sayItLike": "MOH-theh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "goodbye / good night",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Ni moce!",
+       "en": "Good-bye! / Good night! (respectful)",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "to sleep",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "…ena sega ni sosovu se moce.",
+       "en": "…shall neither slumber nor sleep. — Psalm 121:4",
+       "src": "BIBLE1864"
+      }
+     ]
+    }
+   ],
+   "notes": "Gatty: 'Sa moce!' or, more respectfully, 'Ni moce!' — good-bye / good night. 'Ni moce toka mada' = good night for now. To two people: 'Drau moce!'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "sa-yadra",
+   "fj": "Sa yadra!",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "SAH YAH-ndrah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "Good morning! (yadra = awake)",
+     "sources": [
+      "GATTY",
+      "TEPAPA"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "yadra: to be awake, to wake up",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Literally '(you) are awake!'",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vosota",
+   "fj": "Vosota",
+   "topic": "greetings",
+   "phrase": false,
+   "sayItLike": "voh-SOH-tah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "sorry (lit. 'be patient with / forgive')",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "patience, forgiveness (noun)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vosoti-au",
+   "fj": "Vosoti au",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "voh-SOH-tee AH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "excuse me",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "o-cei-na-yacamu",
+   "fj": "O cei na yacamu?",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "OH THEH-ee NAH yah-THAH-moo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "What is your name?",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "CAREFUL: Gatty says this is how you ask a CHILD their name — 'it would be rude to speak to an adult in that blunt way.' Ask family for the respectful way to ask an adult. Literally 'Who is your name?'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "na-yacaqu-o",
+   "fj": "Na yacaqu o …",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "NAH yah-THAH-nggoo OH",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "My name is …",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Na yacaqu o Seru.",
+       "en": "My name is Seru.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "The MPP card writes 'ko' instead of 'o' — both forms are used.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "o-sa-vakacava-tiko",
+   "fj": "O sa vakacava tiko?",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "OH SAH vah-kah-THAH-vah TEE-koh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "How are you? (to one person)",
+     "sources": [
+      "MPP"
+     ],
+     "status": "one-source",
+     "examples": []
+    }
+   ],
+   "notes": "To two people: 'Drau sa vakacava tiko?'; to three or more: 'Dou sa vakacava tiko?' (MPP). Fijian changes 'you' depending on how many people. Gatty gives another common way to ask — see 'Bulabula vinaka tiko?'.",
+   "status": "one-source",
+   "audio": null
+  },
+  {
+   "id": "au-daumaka-tiko-vinaka",
+   "fj": "Au daumaka tiko, vinaka",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "AH-oo ndah-oo-MAH-kah TEE-koh vee-NAH-kah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "I'm fine, thank you",
+     "sources": [
+      "MPP"
+     ],
+     "status": "one-source",
+     "examples": []
+    }
+   ],
+   "notes": "NOT RECOMMENDED: Gatty (main source) says 'daumaka' describes pleasant things and occasions, not people. Use the reply 'Vakalailai' instead. Kept only so your family can settle it.",
+   "status": "not-recommended",
+   "audio": null
+  },
+  {
+   "id": "bulabula-vinaka-tiko",
+   "fj": "Bulabula vinaka tiko?",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "mboo-lah-MBOO-lah vee-NAH-kah TEE-koh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "How are you? (lit. in good health?)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "The customary reply is 'Vakalailai' — I'm doing fine (Gatty). 'bulabula' = healthy; in Fiji being well-built is a sign of good health. Gatty is the main source, so this is the app's main way to ask 'how are you?'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vakacava",
+   "fj": "Vakacava?",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "vah-kah-THAH-vah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "How are things? What's up? (vakacava = how)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Vakacava o koya?",
+       "en": "How is she/he doing?",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "The NZ card's 'O sa vakacava tiko?' (How are you?) builds on this word.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vakalailai",
+   "fj": "Vakalailai",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "vah-kah-lah-ee-LAH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "(I'm) doing fine — the customary reply to 'Bulabula vinaka tiko?'",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "o-kemuni-mai-vei",
+   "fj": "O kemuni mai vei?",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "OH keh-MOO-nee MAH-ee VEH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "Where are you from? (polite)",
+     "sources": [
+      "MPP"
+     ],
+     "status": "one-source",
+     "examples": []
+    }
+   ],
+   "notes": "'mai' = from (Wiktionary: 'Au lako mai Suva' — I came from Suva).",
+   "status": "one-source",
+   "audio": null
+  },
+  {
+   "id": "au-sega-ni-kila",
+   "fj": "Au sega ni kila",
+   "topic": "greetings",
+   "phrase": true,
+   "sayItLike": "AH-oo SEH-ngah NEE KEE-lah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "I don't know",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kana",
+   "fj": "kana",
+   "topic": "home",
+   "phrase": false,
+   "sayItLike": "KAH-nah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to eat",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "TEPAPA",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Sa kana vinaka. Mai kana!",
+       "en": "It tastes good. Come and eat!",
+       "src": "WIKT"
+      },
+      {
+       "fj": "O sa kana?",
+       "en": "Have you eaten?",
+       "src": "MPP"
+      }
+     ]
+    },
+    {
+     "en": "a meal; food",
+     "sources": [
+      "WIKT"
+     ],
+     "status": "one-source",
+     "examples": []
+    },
+    {
+     "en": "to eat away at, to hurt (figurative)",
+     "sources": [
+      "WIKT"
+     ],
+     "status": "one-source",
+     "examples": [
+      {
+       "fj": "E kana e loma vei au na nomu vosa.",
+       "en": "Your words hurt me. (lit. eat away inside me)",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "When eating, it's customary — virtually required — to invite any visitor or passer-by to share: 'Mai kana!' Grace is said before meals in almost every household (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kakana",
+   "fj": "kakana",
+   "topic": "home",
+   "phrase": false,
+   "sayItLike": "kah-KAH-nah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "food",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E vinaka na kakana.",
+       "en": "The food is good.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "wai",
+   "fj": "wai",
+   "topic": "home",
+   "phrase": false,
+   "sayItLike": "WAH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "water",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "e dua na bilo wai",
+       "en": "a cup of water",
+       "src": "WIKT"
+      },
+      {
+       "fj": "Sa lako mai e dua na yalewa ni Samaria me taki wai.",
+       "en": "A woman of Samaria came to draw water. — John 4:7",
+       "src": "BIBLE1864"
+      }
+     ]
+    },
+    {
+     "en": "medicine; a cure",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E sega na kena wai.",
+       "en": "There's no cure for that.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "river, stream (also starts many river names: Wailevu = 'big river')",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Au sivia na wai.",
+       "en": "I crossed the river.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "Both dictionaries also list slang ('drunk') and vulgar meanings — worth knowing so you're not caught out. 'wai ni vanua' is a ceremonial term for yaqona (kava) (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "gunu",
+   "fj": "gunu",
+   "topic": "home",
+   "phrase": false,
+   "sayItLike": "NGOO-noo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to drink",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Solia mai vei au meʼu gunu.",
+       "en": "Give me (water) to drink. — John 4:7",
+       "src": "BIBLE1864"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lako-mai",
+   "fj": "lako mai",
+   "topic": "home",
+   "phrase": true,
+   "sayItLike": "LAH-koh MAH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "come (here, towards the speaker)",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Lako mai!",
+       "en": "Come here!",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "'mai' points towards the speaker; 'yani' points away.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lako-yani",
+   "fj": "lako yani",
+   "topic": "home",
+   "phrase": true,
+   "sayItLike": "LAH-koh YAH-nee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "go (away from the speaker)",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vale",
+   "fj": "vale",
+   "topic": "home",
+   "phrase": false,
+   "sayItLike": "VAH-leh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "house, home",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Ia ni sa yaco ki vale…",
+       "en": "And when he comes home… — Luke 15:6",
+       "src": "BIBLE1864"
+      },
+      {
+       "fj": "E lako ki vale ko koya.",
+       "en": "She/he went home.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "building; (in compounds) a place for something",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "vale ni bula",
+       "en": "hospital (lit. house of health)",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "koro",
+   "fj": "koro",
+   "topic": "home",
+   "phrase": false,
+   "sayItLike": "KOH-roh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "village, town",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "O cei na nomu koro?",
+       "en": "What is the name of your village?",
+       "src": "WIKT"
+      },
+      {
+       "fj": "Au lako ki koro nikua.",
+       "en": "I'm going to the village today.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "Family ties to villages matter: your koro dina is your father's village, where you're registered in the clan; your koro ni vasu is your mother's village, where you have special rights and responsibilities (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tamata",
+   "fj": "tamata",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "tah-MAH-tah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "person, people",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Traditionally, anyone but a chief should say 'tamata, tabuyani' (people, with respect), not just 'tamata' (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tagane",
+   "fj": "tagane",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "tah-NGAH-neh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "man; male",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "yalewa",
+   "fj": "yalewa",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "yah-LEH-wah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "woman; female",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Sa lako mai e dua na yalewa ni Samaria…",
+       "en": "A woman of Samaria came… — John 4:7",
+       "src": "BIBLE1864"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "gone",
+   "fj": "gone",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "NGOH-neh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "child; youngest one of a family (gone tagane = boy, gone yalewa = girl)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E vica na nomu gone?",
+       "en": "How many children do you have?",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "pupil, student (gonevuli)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "young; younger",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "…ko koya sa gone vei rau…",
+       "en": "…the younger of the two… — Luke 15:12",
+       "src": "BIBLE1864"
+      },
+      {
+       "fj": "O iko e gone vei au.",
+       "en": "You are younger than me.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tama",
+   "fj": "tama-",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "TAH-mah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "father — always with an ending: tamaqu (my father), tamamu (your father), tamana (his/her father)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Tamaqu, solia mai vei au…",
+       "en": "Father, give me… — Luke 15:12",
+       "src": "BIBLE1864"
+      },
+      {
+       "fj": "Na tamaqu sa lako ki vale.",
+       "en": "My father went home.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "father's brother (paternal uncle)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Paternal uncles are considered fathers, just as cousins count as brothers and sisters. It is still better manners to refer to someone by a family term or title than by name (Gatty). Family words take the 'my/your/his' ending on the word itself (tama-qu), not 'noqu' in front. This is one of Fijian's possessive types.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tina",
+   "fj": "tina-",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "TEE-nah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "mother — tinaqu (my mother), tinana (his/her mother)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Na tinaqu sa lako ki na makete.",
+       "en": "My mother went to the market.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "mother's sister (maternal aunt); also father's brother's wife",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E dua na tinaqu e tiko mai Suva.",
+       "en": "One of my aunts lives in Suva.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "Like tama-, it always takes the 'my/your/his' ending.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "luve",
+   "fj": "luve-",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "LOO-veh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "child (of someone) — luvequ (my child), luvemu (your child), luvena (his/her child)",
+     "sources": [
+      "GATTY",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Drau lesu tani, na luvequ.",
+       "en": "Turn back, my daughters. — Ruth 1:11",
+       "src": "BIBLE1864"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "taci",
+   "fj": "taci-",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "TAH-thee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "younger sibling of the SAME sex (a brother's younger brother, a sister's younger sister) — taciqu (my…), tacimu (your…)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Sa lako tale mai na tacimu.",
+       "en": "Your brother has come back. — Luke 15:27",
+       "src": "BIBLE1864"
+      }
+     ]
+    }
+   ],
+   "notes": "Fijian sorts siblings by age and sex: taci- = younger, same sex; tuaka- = older, same sex; gane- = opposite sex (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "tuaka",
+   "fj": "tuaka-",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "too-AH-kah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "older sibling of the same sex — tuakaqu (my…)",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "gane",
+   "fj": "gane-",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "NGAH-neh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "sibling of the opposite sex: a man's sister, a woman's brother — ganequ (my…)",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Traditionally a respect (tabu) relationship: brother and sister avoided talking or contact, unless an older sister had a motherly role (Gatty). Ask family how it works today.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "wati",
+   "fj": "wati-",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "WAH-tee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "spouse (husband or wife) — watina (his wife / her husband)",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Na noqu wati e cakacaka tiko.",
+       "en": "My spouse is working.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "Wiktionary also lists kinship uses (opposite-sex cross-cousin, in-laws) — ask family how they use it.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "weka",
+   "fj": "weka-",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "WEH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "relatives, kin — and anyone in your wider circle (friends, colleagues) — wekaqu (my…), wekana (his/her…)",
+     "sources": [
+      "GATTY",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "…sa kacivi ira vata na wekana kei na lewe ni koro…",
+       "en": "…he calls together his friends and neighbours… — Luke 15:6",
+       "src": "BIBLE1864"
+      }
+     ]
+    }
+   ],
+   "notes": "A Fijian's 'weka' is a far wider network than Europeans usually count as relatives (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "itokani",
+   "fj": "itokani",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "ee-toh-KAH-nee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "friend, companion — implies someone protective and supportive",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Te Papa uses a different expression, 'nomui tau' (your friend). Two words for friend — ask family which they use.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "matavuvale",
+   "fj": "matavuvale",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "mah-tah-voo-VAH-leh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "family (the household's nuclear family)",
+     "sources": [
+      "GATTY",
+      "TEPAPA"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "turaga",
+   "fj": "turaga",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "too-RAH-ngah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "chief; man of rank",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Na turaga bale e tiko e vale.",
+       "en": "The high chief is at home.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "gentleman, man (polite)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E lako mai na turaga.",
+       "en": "The gentleman is coming.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "Lord (in church use)",
+     "sources": [
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "not-in-gatty",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "marama",
+   "fj": "marama",
+   "topic": "family",
+   "phrase": false,
+   "sayItLike": "mah-RAH-mah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "lady, woman (respectful)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E levu na marama era lako mai.",
+       "en": "Many ladies came.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "wife",
+     "sources": [
+      "WIKT"
+     ],
+     "status": "one-source",
+     "examples": [
+      {
+       "fj": "na noqu marama",
+       "en": "my wife",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "The respectful counterpart of 'turaga'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "siga",
+   "fj": "siga",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "SEE-ngah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "day",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "TEPAPA",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Sa siga vinaka nikua.",
+       "en": "It's a nice day today.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "sun, sunshine",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Sa katakata na siga nikua.",
+       "en": "The sun is hot today.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "bogi",
+   "fj": "bogi",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "MBOH-ngee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "night",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "'Bogi!' — greeting called out when passing or entering a house at night",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "bogirua — the day before yesterday, or the day after tomorrow",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "mataka",
+   "fj": "mataka",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "mah-TAH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "tomorrow (ni mataka / ena mataka)",
+     "sources": [
+      "GATTY",
+      "TEPAPA"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "morning",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "edaidai",
+   "fj": "edaidai",
+   "topic": "time",
+   "phrase": false,
+   "sayItLike": "eh-ndah-ee-NDAH-ee",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "today",
+     "sources": [
+      "GATTY",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "'nikua' also means today (Gatty) — Wiktionary's examples use it.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "au",
+   "fj": "au",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "AH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "I, me",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E lomani au na noqu Kalou.",
+       "en": "My God loves me.",
+       "src": "MPP"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "iko",
+   "fj": "iko",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "EE-koh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "you (one person) — only with people you're very familiar with",
+     "sources": [
+      "GATTY",
+      "TEPAPA",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "With anyone you should show respect to, use the respectful forms (ni / kemuni) instead (Gatty).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "koya",
+   "fj": "koya",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "KOH-yah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "he, she, it; him, her",
+     "sources": [
+      "GATTY",
+      "WIKT",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Au sa raici koya.",
+       "en": "I see him/her.",
+       "src": "WIKT"
+      }
+     ]
+    },
+    {
+     "en": "that one (over there)",
+     "sources": [
+      "GATTY",
+      "WIKT"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Raica koya na vale levu.",
+       "en": "Look at that big house over there.",
+       "src": "WIKT"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "noqu",
+   "fj": "noqu",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "NOH-nggoo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "my (for general things)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "na noqu Kalou",
+       "en": "my God",
+       "src": "MPP"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "nomu",
+   "fj": "nomu",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "NOH-moo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "your (one person, general things)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "nona",
+   "fj": "nona",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "NOH-nah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "his, her (general things)",
+     "sources": [
+      "GATTY",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kemuni",
+   "fj": "kemuni",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "keh-MOO-nee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "you (several people)",
+     "sources": [
+      "GATTY",
+      "MPP"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "you (polite, even to one person)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "marau",
+   "fj": "marau",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "mah-RAH-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "happy; joy, to rejoice",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "TEPAPA",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "…me datou kana, ka marau.",
+       "en": "…let us eat and be merry. — Luke 15:23",
+       "src": "BIBLE1864"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lomani",
+   "fj": "lomani",
+   "topic": "core",
+   "phrase": false,
+   "sayItLike": "loh-MAH-nee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "to love (someone)",
+     "sources": [
+      "GATTY",
+      "MPP",
+      "BIBLE1864"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E lomani au na noqu Kalou.",
+       "en": "My God loves me.",
+       "src": "MPP"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  }
+ ]
+}
