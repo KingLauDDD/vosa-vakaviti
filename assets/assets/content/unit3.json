@@ -1,0 +1,1118 @@
+{
+ "unit": 3,
+ "title": "Everyday things",
+ "topics": {
+  "colours": "Colours",
+  "fruit": "Fruit",
+  "transport": "Getting around",
+  "household": "Around the house"
+ },
+ "language": "Standard Fijian (Bauan)",
+ "mainSource": "GATTY",
+ "sources": {
+  "GATTY": {
+   "name": "Ronald Gatty, Fijian-English Dictionary (2009), Cornell University SEAP",
+   "url": "https://ecommons.cornell.edu/entities/publication/954bb366-f57b-4167-a131-6c76a80d0a1f",
+   "role": "main"
+  },
+  "MPP": {
+   "name": "NZ Ministry for Pacific Peoples — Fijian language cards (2022 and 2024 editions)",
+   "url": "https://mpia.govt.nz/assets/Resources/Pacific-Language-Cards-2022/Fijian-Language-Card.pdf"
+  },
+  "TEPAPA": {
+   "name": "Te Papa (Museum of New Zealand) — Fijian language activity book (CC BY-NC 4.0)",
+   "url": "https://www.tepapa.govt.nz/assets/76067/1693189257-fijian_language_activity_book_a4_0.pdf"
+  },
+  "WIKT": {
+   "name": "Wiktionary — Fijian entries (CC BY-SA 4.0)",
+   "url": "https://en.wiktionary.org/wiki/Category:Fijian_language"
+  },
+  "BIBLE1864": {
+   "name": "Ai Vola Tabu, 1864 (public domain, older Fijian) via bible.com",
+   "url": "https://www.bible.com/versions/3839-fij1864-ai-vola-tabu"
+  }
+ },
+ "entries": [
+  {
+   "id": "damudamu",
+   "fj": "damudamu",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "ndah-moo-NDAH-moo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "red",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "mata damudamu",
+       "en": "red-eyed (from tiredness)",
+       "src": "GATTY"
+      }
+     ]
+    },
+    {
+     "en": "fair-skinned (of a person)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vulavula",
+   "fj": "vulavula",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "voo-lah-VOO-lah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "white",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Built on 'vula', the moon.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "loaloa",
+   "fj": "loaloa",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "loh-ah-LOH-ah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "black, dark-coloured (soot, dye, clouds)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "dromodromo",
+   "fj": "dromodromo",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "ndroh-moh-NDROH-moh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "yellow (also the yolk of an egg)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "drokadroka",
+   "fj": "drokadroka",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "ndroh-kah-NDROH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "green (first of plants; now any green)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "green, unseasoned (firewood, timber)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "karakarawa",
+   "fj": "karakarawa",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "kah-rah-kah-RAH-wah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "blue (sky, sea, fish)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Sa karakarawa na draki.",
+       "en": "It is relatively cloudless day with blue sky.",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Formerly this one word covered both blue and green, like the colours of some Fiji parrots. Today 'drokadroka' is used for green.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "damu",
+   "fj": "damu",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "NDAH-moo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "brown, dull red, auburn",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "piqi",
+   "fj": "piqi",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "PEE-nggee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "pink",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "lokaloka",
+   "fj": "lokaloka",
+   "topic": "colours",
+   "phrase": false,
+   "sayItLike": "loh-kah-LOH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "mauve, light purple",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "maqo",
+   "fj": "maqo",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "MAH-nggoh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "mango",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "In season roughly November to March, earlier in the West.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "weleti",
+   "fj": "weleti",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "weh-LEH-tee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "papaya, pawpaw",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "jaina",
+   "fj": "jaina",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "chah-EE-nah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "banana",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "ikau tiaina",
+       "en": "hand or small bunch of bananas",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Also spelled 'tiaina' (from 'China'). The cooking plantain is a different word: 'vudi'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "vudi",
+   "fj": "vudi",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "VOO-ndee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "plantain (cooking banana)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Often eaten cooked, sometimes as a sweet pudding with coconut cream.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "moli",
+   "fj": "moli",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "MOH-lee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "citrus fruit",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Moli karokaro = bush lemon (named for its bumpy skin).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "painapiu",
+   "fj": "painapiu",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "pah-ee-nah-PEE-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "pineapple",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "na vua ni painapiu",
+       "en": "the pineapple fruit",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "niu",
+   "fj": "niu",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "NEE-oo",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "mature coconut",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Vu ni niu = coconut palm.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "uto",
+   "fj": "uto",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "OO-toh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "breadfruit",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "There are some forty varieties.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "dawa",
+   "fj": "dawa",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "NDAH-wah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "dawa — a sweet fruit with translucent flesh, rather like a lychee",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "kavika",
+   "fj": "kavika",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "kah-VEE-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "Malay apple",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "meleni",
+   "fj": "meleni",
+   "topic": "fruit",
+   "phrase": false,
+   "sayItLike": "meh-LEH-nee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "watermelon",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "You 'drink' (gunu) a melon rather than eat it — the same goes for an orange or a mango.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "motoka",
+   "fj": "motoka",
+   "topic": "transport",
+   "phrase": false,
+   "sayItLike": "moh-TOH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "car",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "draivataka na motoka",
+       "en": "drive the car",
+       "src": "GATTY"
+      },
+      {
+       "fj": "kelea na motoka",
+       "en": "park the car",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Vodo ena motoka = get in the car.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "basi",
+   "fj": "basi",
+   "topic": "transport",
+   "phrase": false,
+   "sayItLike": "MBAH-see",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "bus",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "waraka na basi",
+       "en": "wait for the bus",
+       "src": "GATTY"
+      },
+      {
+       "fj": "calata na basi",
+       "en": "miss the bus",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Na ikelekele ni basi = the bus stop.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "keria",
+   "fj": "keria",
+   "topic": "transport",
+   "phrase": false,
+   "sayItLike": "keh-REE-ah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "carrier, van, truck",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "From English 'carrier'. It has largely replaced the older word 'lori' (lorry).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "waqa",
+   "fj": "waqa",
+   "topic": "transport",
+   "phrase": false,
+   "sayItLike": "WAH-nggah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "boat",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "waqavuka",
+   "fj": "waqavuka",
+   "topic": "transport",
+   "phrase": false,
+   "sayItLike": "wah-nggah-VOO-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "aeroplane",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Literally a flying boat (vuka = to fly).",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "sitima",
+   "fj": "sitima",
+   "topic": "transport",
+   "phrase": false,
+   "sayItLike": "see-TEE-mah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "ship (steamship)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Sitima ni vanua = train.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "basikeli",
+   "fj": "basikeli",
+   "topic": "transport",
+   "phrase": false,
+   "sayItLike": "mbah-see-KEH-lee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "bicycle",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ose",
+   "fj": "ose",
+   "topic": "transport",
+   "phrase": false,
+   "sayItLike": "OH-seh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "horse",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "teveli",
+   "fj": "teveli",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "teh-VEH-lee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "table",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "ena teveli",
+       "en": "on the table",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "idabedabe",
+   "fj": "idabedabe",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "ee-ndah-mbeh-NDAH-mbeh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "chair, seat",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "imocemoce",
+   "fj": "imocemoce",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "ee-moh-theh-MOH-theh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "bed",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ilokoloko",
+   "fj": "ilokoloko",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "ee-loh-koh-LOH-koh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "pillow",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Pillows with sewn patterns or homely slogans are given as gifts at births and weddings.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "katuba",
+   "fj": "katuba",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "kah-TOO-mbah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "door, doorway",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Traditional Fijian houses had no hinged doors — a mat or woven leaves closed the doorway.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "katuba-leka",
+   "fj": "katuba leka",
+   "topic": "household",
+   "phrase": true,
+   "sayItLike": "kah-TOO-mbah LEH-kah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "window",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Literally 'short door'.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "iloilo",
+   "fj": "iloilo",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "ee-loh-EE-loh",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "mirror",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    },
+    {
+     "en": "glass",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Mata iloilo = spectacles, glasses.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "bilo",
+   "fj": "bilo",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "MBEE-loh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "cup",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "e dua na bilo wai",
+       "en": "a cup of water",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "Bilo iloilo = drinking glass.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "veleti",
+   "fj": "veleti",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "veh-LEH-tee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "plate",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "sepuni",
+   "fj": "sepuni",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "seh-POO-nee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "spoon",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Spoons are a modern thing — traditionally food was eaten without utensils.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "isele",
+   "fj": "isele",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "ee-SEH-leh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "knife (often a cane knife for the garden)",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "sosipani",
+   "fj": "sosipani",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "soh-see-PAH-nee",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "saucepan, pot",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "sitovu",
+   "fj": "sitovu",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "see-TOH-voo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "stove",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "Me waqa na sitovu.",
+       "en": "Light the stove.",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "sovu",
+   "fj": "sovu",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "SOH-voo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "soap",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ki",
+   "fj": "ki",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "KEE",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "key",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Vakitaka = to lock with a key.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "cina",
+   "fj": "cina",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "THEE-nah",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "lamp, torch, light",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "Cina livaliva = electric light; mata ni cina = light bulb.",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "isulu",
+   "fj": "isulu",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "ee-SOO-loo",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "cloth, clothing",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "ilavo",
+   "fj": "ilavo",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "ee-LAH-voh",
+   "sayItLikeReliable": true,
+   "senses": [
+    {
+     "en": "money",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": [
+      {
+       "fj": "E sega na nona ilavo.",
+       "en": "He/she has no money.",
+       "src": "GATTY"
+      }
+     ]
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  },
+  {
+   "id": "sitoa",
+   "fj": "sitoa",
+   "topic": "household",
+   "phrase": false,
+   "sayItLike": "see-TOH-ah",
+   "sayItLikeReliable": false,
+   "senses": [
+    {
+     "en": "store, shop",
+     "sources": [
+      "GATTY"
+     ],
+     "status": "verified",
+     "examples": []
+    }
+   ],
+   "notes": "",
+   "status": "verified",
+   "audio": null
+  }
+ ]
+}

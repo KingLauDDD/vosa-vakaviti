@@ -88,7 +88,7 @@
      "examples": []
     }
    ],
-   "notes": "The same word covers 'hello', 'life' and 'to live' — the greeting literally wishes someone life/health. 'Bula!' is often answered 'Bula vinaka!' (Gatty).",
+   "notes": "The same word covers 'hello', 'life' and 'to live' — the greeting literally wishes someone life/health. 'Bula!' is often answered 'Bula vinaka!'.",
    "status": "verified",
    "audio": null
   },
@@ -109,7 +109,7 @@
      "examples": []
     }
    ],
-   "notes": "Wiktionary lists 'bula vinaka' as a synonym of 'bula'. When this form is used (formal? to a group?) still needs a second source.",
+   "notes": "Means much the same as 'bula'. Ask family when this fuller form is used.",
    "status": "one-source",
    "audio": null
   },
@@ -149,7 +149,7 @@
      ]
     }
    ],
-   "notes": "Context decides: on its own after a favour it means 'thank you'; describing something it means 'good'. Using 'vinaka' for a plain 'thank you' is a modern, European-influenced habit. Traditionally, thanks for a gift or a big favour is shown with a few soft claps of cupped hands, often seated or with a bowed back (Gatty).",
+   "notes": "Context decides: on its own after a favour it means 'thank you'; describing something it means 'good'. Using 'vinaka' for a plain 'thank you' is a modern, European-influenced habit. Traditionally, thanks for a gift or a big favour is shown with a few soft claps of cupped hands, often seated or with a bowed back.",
    "status": "verified",
    "audio": null
   },
@@ -204,13 +204,13 @@
      "examples": [
       {
        "fj": "…a sa muri na nomudou kerekere vua.",
-       "en": "…before you ask him (lit. before your requests to him). — Matthew 6:8",
+       "en": "…before you ask him (lit. before your requests to him).",
        "src": "BIBLE1864"
       }
      ]
     }
    ],
-   "notes": "Kerekere is also a social custom: relatives may ask for things and are expected to share, as part of an ongoing give-and-take (Gatty).",
+   "notes": "Kerekere is also a social custom: relatives may ask for things and are expected to share, as part of an ongoing give-and-take.",
    "status": "verified",
    "audio": null
   },
@@ -233,7 +233,7 @@
      "examples": []
     }
    ],
-   "notes": "Traditionally Fijians answer with strict logic: to 'Aren't you going to town?', 'Io' means 'Yes, I'm not going.' Many people say yes by raising their eyebrows or chin, and may decline by staying silent rather than saying 'no' (Gatty).",
+   "notes": "Traditionally Fijians answer with strict logic: to 'Aren't you going to town?', 'Io' means 'Yes, I'm not going.' Many people say yes by raising their eyebrows or chin, and may decline by staying silent rather than saying 'no'.",
    "status": "verified",
    "audio": null
   },
@@ -336,13 +336,13 @@
      "examples": [
       {
        "fj": "…ena sega ni sosovu se moce.",
-       "en": "…shall neither slumber nor sleep. — Psalm 121:4",
+       "en": "…shall neither slumber nor sleep.",
        "src": "BIBLE1864"
       }
      ]
     }
    ],
-   "notes": "Gatty: 'Sa moce!' or, more respectfully, 'Ni moce!' — good-bye / good night. 'Ni moce toka mada' = good night for now. To two people: 'Drau moce!'.",
+   "notes": "'Sa moce!' or, more respectfully, 'Ni moce!' — good-bye / good night. 'Ni moce toka mada' = good night for now. To two people: 'Drau moce!'.",
    "status": "verified",
    "audio": null
   },
@@ -447,7 +447,7 @@
      "examples": []
     }
    ],
-   "notes": "CAREFUL: Gatty says this is how you ask a CHILD their name — 'it would be rude to speak to an adult in that blunt way.' Ask family for the respectful way to ask an adult. Literally 'Who is your name?'.",
+   "notes": "CAREFUL: This is how you ask a CHILD their name — 'it would be rude to speak to an adult in that blunt way.' Ask family for the respectful way to ask an adult. Literally 'Who is your name?'.",
    "status": "verified",
    "audio": null
   },
@@ -476,7 +476,7 @@
      ]
     }
    ],
-   "notes": "The MPP card writes 'ko' instead of 'o' — both forms are used.",
+   "notes": "You'll also see 'ko' instead of 'o' — both forms are used.",
    "status": "verified",
    "audio": null
   },
@@ -497,7 +497,7 @@
      "examples": []
     }
    ],
-   "notes": "To two people: 'Drau sa vakacava tiko?'; to three or more: 'Dou sa vakacava tiko?' (MPP). Fijian changes 'you' depending on how many people. Gatty gives another common way to ask — see 'Bulabula vinaka tiko?'.",
+   "notes": "To two people: 'Drau sa vakacava tiko?'; to three or more: 'Dou sa vakacava tiko?'. Fijian changes 'you' depending on how many people. Another common way to ask — see 'Bulabula vinaka tiko?'.",
    "status": "one-source",
    "audio": null
   },
@@ -518,7 +518,7 @@
      "examples": []
     }
    ],
-   "notes": "NOT RECOMMENDED: Gatty (main source) says 'daumaka' describes pleasant things and occasions, not people. Use the reply 'Vakalailai' instead. Kept only so your family can settle it.",
+   "notes": "NOT RECOMMENDED: 'daumaka' describes pleasant things and occasions, not people. Use the reply 'Vakalailai' instead. Kept only so your family can settle it.",
    "status": "not-recommended",
    "audio": null
   },
@@ -539,7 +539,7 @@
      "examples": []
     }
    ],
-   "notes": "The customary reply is 'Vakalailai' — I'm doing fine (Gatty). 'bulabula' = healthy; in Fiji being well-built is a sign of good health. Gatty is the main source, so this is the app's main way to ask 'how are you?'.",
+   "notes": "The customary reply is 'Vakalailai' — I'm doing fine. 'bulabula' = healthy; in Fiji being well-built is a sign of good health.",
    "status": "verified",
    "audio": null
   },
@@ -608,7 +608,7 @@
      "examples": []
     }
    ],
-   "notes": "'mai' = from (Wiktionary: 'Au lako mai Suva' — I came from Suva).",
+   "notes": "'mai' = from (e.g. 'Au lako mai Suva' — I came from Suva).",
    "status": "one-source",
    "audio": null
   },
@@ -689,7 +689,7 @@
      ]
     }
    ],
-   "notes": "When eating, it's customary — virtually required — to invite any visitor or passer-by to share: 'Mai kana!' Grace is said before meals in almost every household (Gatty).",
+   "notes": "When eating, it's customary — virtually required — to invite any visitor or passer-by to share: 'Mai kana!' Grace is said before meals in almost every household.",
    "status": "verified",
    "audio": null
   },
@@ -747,7 +747,7 @@
       },
       {
        "fj": "Sa lako mai e dua na yalewa ni Samaria me taki wai.",
-       "en": "A woman of Samaria came to draw water. — John 4:7",
+       "en": "A woman of Samaria came to draw water.",
        "src": "BIBLE1864"
       }
      ]
@@ -783,7 +783,7 @@
      ]
     }
    ],
-   "notes": "Both dictionaries also list slang ('drunk') and vulgar meanings — worth knowing so you're not caught out. 'wai ni vanua' is a ceremonial term for yaqona (kava) (Gatty).",
+   "notes": "It also has slang ('drunk') and vulgar meanings — worth knowing so you're not caught out. 'wai ni vanua' is a ceremonial term for yaqona (kava).",
    "status": "verified",
    "audio": null
   },
@@ -806,7 +806,7 @@
      "examples": [
       {
        "fj": "Solia mai vei au meʼu gunu.",
-       "en": "Give me (water) to drink. — John 4:7",
+       "en": "Give me (water) to drink.",
        "src": "BIBLE1864"
       }
      ]
@@ -889,7 +889,7 @@
      "examples": [
       {
        "fj": "Ia ni sa yaco ki vale…",
-       "en": "And when he comes home… — Luke 15:6",
+       "en": "And when he comes home…",
        "src": "BIBLE1864"
       },
       {
@@ -949,7 +949,7 @@
      ]
     }
    ],
-   "notes": "Family ties to villages matter: your koro dina is your father's village, where you're registered in the clan; your koro ni vasu is your mother's village, where you have special rights and responsibilities (Gatty).",
+   "notes": "Family ties to villages matter: your koro dina is your father's village, where you're registered in the clan; your koro ni vasu is your mother's village, where you have special rights and responsibilities.",
    "status": "verified",
    "audio": null
   },
@@ -972,7 +972,7 @@
      "examples": []
     }
    ],
-   "notes": "Traditionally, anyone but a chief should say 'tamata, tabuyani' (people, with respect), not just 'tamata' (Gatty).",
+   "notes": "Traditionally, anyone but a chief should say 'tamata, tabuyani' (people, with respect), not just 'tamata'.",
    "status": "verified",
    "audio": null
   },
@@ -1019,7 +1019,7 @@
      "examples": [
       {
        "fj": "Sa lako mai e dua na yalewa ni Samaria…",
-       "en": "A woman of Samaria came… — John 4:7",
+       "en": "A woman of Samaria came…",
        "src": "BIBLE1864"
       }
      ]
@@ -1074,7 +1074,7 @@
      "examples": [
       {
        "fj": "…ko koya sa gone vei rau…",
-       "en": "…the younger of the two… — Luke 15:12",
+       "en": "…the younger of the two…",
        "src": "BIBLE1864"
       },
       {
@@ -1109,7 +1109,7 @@
      "examples": [
       {
        "fj": "Tamaqu, solia mai vei au…",
-       "en": "Father, give me… — Luke 15:12",
+       "en": "Father, give me…",
        "src": "BIBLE1864"
       },
       {
@@ -1129,7 +1129,7 @@
      "examples": []
     }
    ],
-   "notes": "Paternal uncles are considered fathers, just as cousins count as brothers and sisters. It is still better manners to refer to someone by a family term or title than by name (Gatty). Family words take the 'my/your/his' ending on the word itself (tama-qu), not 'noqu' in front. This is one of Fijian's possessive types.",
+   "notes": "Paternal uncles are considered fathers, just as cousins count as brothers and sisters. It is still better manners to refer to someone by a family term or title than by name. Family words take the 'my/your/his' ending on the word itself (tama-qu), not 'noqu' in front. This is one of Fijian's possessive types.",
    "status": "verified",
    "audio": null
   },
@@ -1196,7 +1196,7 @@
      "examples": [
       {
        "fj": "Drau lesu tani, na luvequ.",
-       "en": "Turn back, my daughters. — Ruth 1:11",
+       "en": "Turn back, my daughters.",
        "src": "BIBLE1864"
       }
      ]
@@ -1225,13 +1225,13 @@
      "examples": [
       {
        "fj": "Sa lako tale mai na tacimu.",
-       "en": "Your brother has come back. — Luke 15:27",
+       "en": "Your brother has come back.",
        "src": "BIBLE1864"
       }
      ]
     }
    ],
-   "notes": "Fijian sorts siblings by age and sex: taci- = younger, same sex; tuaka- = older, same sex; gane- = opposite sex (Gatty).",
+   "notes": "Fijian sorts siblings by age and sex: taci- = younger, same sex; tuaka- = older, same sex; gane- = opposite sex.",
    "status": "verified",
    "audio": null
   },
@@ -1275,7 +1275,7 @@
      "examples": []
     }
    ],
-   "notes": "Traditionally a respect (tabu) relationship: brother and sister avoided talking or contact, unless an older sister had a motherly role (Gatty). Ask family how it works today.",
+   "notes": "Traditionally a respect (tabu) relationship: brother and sister avoided talking or contact, unless an older sister had a motherly role. Ask family how it works today.",
    "status": "verified",
    "audio": null
   },
@@ -1304,7 +1304,7 @@
      ]
     }
    ],
-   "notes": "Wiktionary also lists kinship uses (opposite-sex cross-cousin, in-laws) — ask family how they use it.",
+   "notes": "It can also be used for other relatives (opposite-sex cross-cousin, in-laws) — ask family how they use it.",
    "status": "verified",
    "audio": null
   },
@@ -1326,13 +1326,13 @@
      "examples": [
       {
        "fj": "…sa kacivi ira vata na wekana kei na lewe ni koro…",
-       "en": "…he calls together his friends and neighbours… — Luke 15:6",
+       "en": "…he calls together his friends and neighbours…",
        "src": "BIBLE1864"
       }
      ]
     }
    ],
-   "notes": "A Fijian's 'weka' is a far wider network than Europeans usually count as relatives (Gatty).",
+   "notes": "A Fijian's 'weka' is a far wider network than Europeans usually count as relatives.",
    "status": "verified",
    "audio": null
   },
@@ -1354,7 +1354,7 @@
      "examples": []
     }
    ],
-   "notes": "Te Papa uses a different expression, 'nomui tau' (your friend). Two words for friend — ask family which they use.",
+   "notes": "Another expression is 'nomui tau' (your friend). Ask family which they use.",
    "status": "verified",
    "audio": null
   },
@@ -1612,7 +1612,7 @@
      "examples": []
     }
    ],
-   "notes": "'nikua' also means today (Gatty) — Wiktionary's examples use it.",
+   "notes": "'nikua' also means today.",
    "status": "verified",
    "audio": null
   },
@@ -1666,7 +1666,7 @@
      "examples": []
     }
    ],
-   "notes": "With anyone you should show respect to, use the respectful forms (ni / kemuni) instead (Gatty).",
+   "notes": "With anyone you should show respect to, use the respectful forms (ni / kemuni) instead.",
    "status": "verified",
    "audio": null
   },
@@ -1838,7 +1838,7 @@
      "examples": [
       {
        "fj": "…me datou kana, ka marau.",
-       "en": "…let us eat and be merry. — Luke 15:23",
+       "en": "…let us eat and be merry.",
        "src": "BIBLE1864"
       }
      ]
